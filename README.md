@@ -16,9 +16,7 @@ Run the setup, follow the short wizard, and SuperMart Pro POS is installed with 
 
 **Requirements**
 
-- Windows 10 or 11 (64-bit)
-- .NET 10 Desktop Runtime
-- SQL Server Express (the setup warns you clearly if either is missing)
+- Windows 10 or 11 (64-bit) — everything else installs automatically. The setup carries the .NET runtime inside it, and if SQL Server Express is not already present it downloads and installs it for you; internet is needed once during setup only in that case.
 
 **Your data is safe:** installs, updates and uninstalls never delete your data. The database lives in SQL Server and settings/license files live in `C:\ProgramData\SuperMartProPOS` — removing the program never removes your shop's data.
 
